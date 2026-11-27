@@ -1,0 +1,10 @@
+quantity,measured,reference,abs_error,tolerance,unit,pass,note
+logistic lambda(r=4),0.6931465640435759,0.6931471805599453,6.165163694005216e-07,0.0002,,True,exact result: r=4 is conjugate to the tent map
+Feigenbaum delta,4.669201377594339,4.66920160910299,2.3150865136045695e-07,1e-06,,True,"superstable cascade, period 2^11"
+Lorenz lambda_1,0.896376177426348,0.9056,0.009223822573651952,0.03,,True,asymptotic value; finite-time estimate converges slowly
+Lorenz lambda_2,-5.0290570831329574e-05,0.0,5.0290570831329574e-05,0.01,,True,flow direction
+Lorenz lambda_3,-14.56299255231,-14.5723,0.009307447690000359,0.05,,True,
+Lorenz sum(lambda),-13.666666665454484,-13.666666666666666,1.2121823544930521e-09,1e-05,,True,exact: trace of Jacobian = -(sigma + 1 + beta)
+Lorenz Kaplan-Yorke dimension,2.0615481937270745,2.062,0.0004518062729252925,0.02,,True,
+Henon correlation dimension D2,1.206891486227879,1.21,0.0031085137721209577,0.06,,True,
+Henon box-counting dimension D0,1.2721524484927025,1.261,0.011152448492702582,0.03,,True,literature capacity dimension 1.261 +/- 0.003 (Russell et al. 1980)
